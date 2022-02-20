@@ -66,13 +66,3 @@ Why not stack up a bunch of commands to do initial check-in safety checks...
 
 
 ... and then run them all when an agent checks in?
-
-
-#### Accepted Command Types
-
-* `shell [shell command]`: Executes the given shell command. Output or error will be returned.
-* `cd [dir]`: Changes directory without invoking the shell.
-* `download [url] [path]`: Downloads file from url. If `[path]` is provided, that is where the file will be written, if it can be.
-* `shutdown`: Shuts down the agent.
-* `inject [url] [pid]`: Injects shellcode into the given PID using process injection (CreateRemoteThread). Windows-only. 
-* `ps`: Lists processes
