@@ -1,4 +1,3 @@
-# Agent Interaction
 Once an agent has checked in to your listener page and you have a session on the target, how do you interact with it?
 
 ## Basic Command Usage
