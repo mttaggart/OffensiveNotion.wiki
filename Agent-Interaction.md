@@ -124,7 +124,7 @@ Examples:
 ## `shell`
 Usage: `shell [command] `
 
-Description: Executes the given shell command. Output or error will be returned. On Linux, executes the command by calling `bin/bash`. On Windows, executes the command by calling `cmd.exe`
+Description: Executes the given shell command. Output or error will be returned. On Linux, executes the command by calling `/bin/bash`. On Windows, executes the command by calling `cmd.exe`
 
 Options:
 
