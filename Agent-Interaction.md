@@ -19,26 +19,22 @@ If you want to rerun the same command, uncheck the box and it will run at the ne
 
 [pic of example of child block vs left-most block]
 
-
-
-
 # Commands
 These are all of the available commands for the agent, what they do, their usage, and some examples.
 
 ## `cd`
-Usage:
+Usage: `cd [dir]`
 
-Description:
+Description: Changes directory without invoking the shell.
 
 Options:
 
 Examples:
 
-
 ## `download`
-Usage:
+Usage: `download [url] [path]` 
 
-Description:
+Description: Downloads file from a url. If `[path]` is provided, that is where the file will be written, if it can be.
 
 Options:
 
@@ -62,10 +58,10 @@ Options:
 
 Examples:
 
-## `inject`
-Usage:
+## `inject` (Windows Only)
+Usage: `inject [url] [pid]`
 
-Description:
+Description: Injects shellcode into the given PID using process injection (CreateRemoteThread).
 
 Options:
 
@@ -90,9 +86,9 @@ Options:
 Examples:
 
 ## `ps`
-Usage:
+Usage: `ps`
 
-Description:
+Description: Lists processes
 
 Options:
 
@@ -126,18 +122,18 @@ Options:
 Examples:
 
 ## `shell`
-Usage:
+Usage: `shell [command] `
 
-Description:
+Description: Executes the given shell command. Output or error will be returned. On Linux, executes the command by calling `bin/bash`. On Windows, executes the command by calling `cmd.exe`
 
 Options:
 
 Examples:
 
 ## `shutdown`
-Usage:
+Usage: `shutdown`
 
-Description:
+Description: Shuts down the agent. Stops the agent process on the host. No further commands can be issued to the agent.
 
 Options:
 
