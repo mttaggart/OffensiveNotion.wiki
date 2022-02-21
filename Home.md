@@ -1,3 +1,55 @@
+
+> _"Hey, you got your note app in my C2!"_
+
+> _"Hey, you got your C2 in my note app!"_
+
+# OffensiveNotion
+Want to document your red team operation, but think it's lame your notetaking application can't aid in your post-exploitation efforts? Now you can do both, with OffensiveNotion!
+
+OffensiveNotion combines the capabilities of a post-exploitation agent with the power of the Notion notetaking application. The agent sends data to and receives commands from your Notion page. Your C2 traffic blends right in as the agent receives instructions and posts results via the Notion developer API. And when your blue team looks for evidence of shenanigans, none will be the wiser.
+
+![image](https://user-images.githubusercontent.com/57866415/155026732-ac286217-25d5-4eda-b6dc-ad2faa708863.png)
+
+## So What Can It Do?
+With a little setup, you can...
+
+* Receive an agent check in to your notion page:
+
+
+* Run shell commands:
+
+
+* Stack up a bunch of commands to do initial check-in safety checks...
+
+
+*... and then execute them all:
+
+
+* Document your findings as you go on the same page:
+
+
+* Portscan another host or subnet:
+
+
+* Elevate to the administrator context:
+
+
+
+* Persist using one of many different methods:
+
+
+* And, perform remote shellcode injection:
+
+
+
+
+---
+
+## Features
+
+
+---
+
 ### Setting Up A Listener Page
 The "listener" is just a page in a Notion notebook. But you can set it up to catch the callbacks for your agents:
 
@@ -55,14 +107,7 @@ When your agent is built and dispatched to the target environment, it uses your 
 When you click on this page, you are now in the agent's "session". Which is really just a notebook page for the most part, but has some special functions.
 
 ### Running commands
-Make a `To Do` block and add any shell command you want to run on the target. When you are ready to execute the command, add the bullseye emoji to the end: 🎯
-
-When your agent checks in, the stdout of the command will be added to the notebook under the `To Do` block as code-syntax highlighted text.
-
-Hey, remember this is a normal Notion page! Add some documentation for your operation while you go:
 
 
-Why not stack up a bunch of commands to do initial check-in safety checks...
 
 
-... and then run them all when an agent checks in?
