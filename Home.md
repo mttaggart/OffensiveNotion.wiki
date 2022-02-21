@@ -15,32 +15,39 @@ With a little setup, you can...
 
 * Receive an agent check in to your notion page:
 
+[pic]
 
 * Run shell commands:
 
+[pic]
 
 * Stack up a bunch of commands to do initial check-in safety checks...
 
+[pic]
 
-*... and then execute them all:
+* ...and then execute them all:
 
+[pic]
 
 * Document your findings as you go on the same page:
 
+[pic]
 
 * Portscan another host or subnet:
 
+[pic]
 
 * Elevate to the administrator context:
 
-
+[pic]
 
 * Persist using one of many different methods:
 
+[pic]
 
 * And, perform remote shellcode injection:
 
-
+[pic]
 
 
 ---
