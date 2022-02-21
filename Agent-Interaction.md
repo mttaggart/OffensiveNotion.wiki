@@ -2,22 +2,28 @@ Once an agent has checked in to your listener page and you have a session on the
 
 ## Basic Command Usage
 All agent commands are interpreted and executed by using this syntax on the agent session page:
-
-[pic of command]
+![image](https://user-images.githubusercontent.com/6811816/155021780-9eaf7454-89ee-479f-9860-98fccc058911.png)
+_The `todo` item has no 🎯 icon, so will not yet be executed by the agent._
 
 That means that from the agent's page, make a To-Do block (use the keyboard shortcut `/todo` and select from the list), then enter your command, then add the 🎯 emoji at the end. The agent identifies a to-do block with a target emoji in it as a command to execute on the host.
 
 Once a command is executed, the to-do block is checked and the output is added to the page in a code block:
 
-[pic of command executed]
+![image](https://user-images.githubusercontent.com/6811816/155021950-df43bfbc-dd21-4503-b35f-dfce0a6b8f65.png)
 
 If you want to rerun the same command, uncheck the box and it will run at the next check-in!
 
-[pic of unchecked command -> running again]
+![image](https://user-images.githubusercontent.com/6811816/155022003-c4e70715-bd4e-4b0e-9558-4a7efbfd2de0.png)
+
+![image](https://user-images.githubusercontent.com/6811816/155022025-337ca0a8-e72b-4ea3-87ff-ac7ff8dfab91.png)
 
 **Note:** the agent only interprets a to-do block as a command if it is in the outer-most section of the page. So if your command is not running, try hitting escape until the to-do block is sitting furthest to the left on the page. If you put a to-do block as a child of another block on the page, the agent will not interpret it:
 
-[pic of example of child block vs left-most block]
+![image](https://user-images.githubusercontent.com/6811816/155022072-098f032a-6ab5-4950-9df5-76a330eeb10a.png)
+_The indendation denotes the second command is actually a child of the first, and won't be executed._
+
+![image](https://user-images.githubusercontent.com/6811816/155022138-6916c725-86e5-451b-8004-fadae5867cc8.png)
+_There we go._
 
 # Commands
 These are all of the available commands for the agent, what they do, their usage, and some examples.
