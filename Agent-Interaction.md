@@ -97,13 +97,16 @@ The payload can then be hosted anywhere you like, including on a Notion page!
 Examples:
 
 ## `portscan`
-**Usage:** 
+**Usage:** `portscan [IP/CIDR] [allport (true/false)] [concurrency] [timeout]`
 
-**Description:**
+**Description:** Initiates a rapid TCP portscan for a single target IP, or a CIDR-notated subnet.
 
 **Options:**
 
 **Examples:**
+
+* Scan common ports on a `/24` subnet: `portscan 192.168.1.0/24 false 10 0`
+* Scan all ports on a single target, slowing down the scanner: `portscan 192.168.1.12 true 10 5`
 
 ## `ps`
 **Usage:** `ps`
