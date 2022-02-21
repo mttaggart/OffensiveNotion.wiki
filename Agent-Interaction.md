@@ -131,23 +131,35 @@ Examples:
 * Scan common ports on a `/24` subnet: `portscan 192.168.1.0/24 false 10 0`
 * Scan all ports on a single target, slowing down the scanner: `portscan 192.168.1.12 true 10 5`
 
+![image](https://user-images.githubusercontent.com/6811816/155026596-63887fde-7557-47f5-8033-f0a1370071f9.png)
+
+Here we're scanning a local network for common ports. 
+
+![image](https://user-images.githubusercontent.com/6811816/155027352-28f59695-56dd-4904-a956-c50edefd54e5.png)
+
 ## `ps`
 **Usage:** `ps`
 
-**Description:** Lists processes. Returns the PID and process name of each discovered process. This command does not use the shell.
+**Description:** Lists processes. Returns the PID and process name of each discovered process. This command does not use the shell. Note however that this command produces large outputs, and Notion limits each block to 2000 characters, and blocks to having 100 maximum children. You may want to delete or save this info elsewhere after it's produced to keep the page clean.
 
 **Options:**
 
 **Examples:**
+
+![image](https://user-images.githubusercontent.com/6811816/155027505-71d2b14e-14e2-4e9d-a545-f70c7086f2cf.png)
 
 ## `pwd`
-**Usage:**
+**Usage:** `pwd`
 
-**Description:**
+**Description:** Prints working directory. Does not use the shell to do so.
 
 **Options:**
 
 **Examples:**
+
+![image](https://user-images.githubusercontent.com/6811816/155027596-efa64fe2-6c22-48ab-9f51-87b07b82f694.png)
+
+Does what it says on the tin.
 
 ## `runas`
 **Usage:**
@@ -159,13 +171,15 @@ Examples:
 **Examples:**
 
 ## `save`
-**Usage:**
+**Usage:** `save [path]`
 
-**Description:**
+**Description:** Saves the running config to a file at `[path]`. Useful for persisting with a modified config, or for testing purposes. The resulting config file is JSON and readable in plaintext, so beware!
 
 **Options:**
 
 **Examples:**
+
+![image](https://user-images.githubusercontent.com/6811816/155027920-d17a0a33-cee5-4502-9f9b-1248f02e3075.png)
 
 ## `shell`
 **Usage:** `shell [command] `
@@ -175,6 +189,8 @@ Examples:
 **Options:**
 
 **Examples:**
+
+![image](https://user-images.githubusercontent.com/6811816/155027693-5069fc0b-fee8-4e51-9ca0-aa84f956d22b.png)
 
 ## `shutdown`
 **Usage:** `shutdown`
@@ -186,10 +202,13 @@ Examples:
 **Examples:**
 
 ## `sleep`
-**Usage:**
+**Usage:** `sleep [sleep_time] [jitter_range]`
 
-**Description:**
+**Description:** Modifies the running config for `sleep_time` and `jitter_range`, altering the polling frequency of the agent. Both values are in seconds.
 
 **Options:**
 
 **Examples:**
+
+![image](https://user-images.githubusercontent.com/6811816/155028096-df83ce74-a1e5-4164-993e-9c0c516f402b.png)
+
