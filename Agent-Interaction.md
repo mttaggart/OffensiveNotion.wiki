@@ -110,6 +110,26 @@ The payload can then be hosted anywhere you like, including on a Notion page!
 
 **Examples:**
 
+Using the steps listed above, I've created a file, `note.txt`, which is a Meterpreter shellcode represented as `0x` hexcodes, separated by commas, and base64 encoded three times. I'll begin by hosting this file on my attack server on port `9999`.
+
+![image](https://user-images.githubusercontent.com/6811816/155029171-5d47b553-8f8f-421d-b940-953566d33682.png)
+
+At the same time, I configure Metasploit to await my callback on the `LPORT` I configured when making the payload with `msfvenom`.
+
+![image](https://user-images.githubusercontent.com/6811816/155029264-a7088762-5d8f-495c-a72e-31f0845a8c3b.png)
+
+And run the listener.
+
+![image](https://user-images.githubusercontent.com/6811816/155029484-93447e50-438a-487c-878c-5186e6745bd9.png)
+
+To inject, we need something to inject into. Let's get a process using `ps`.
+
+![image](https://user-images.githubusercontent.com/6811816/155029567-f75cb807-ea23-4473-8aed-0927996584a3.png)
+
+Looks like Notion is actually running. Great, let's use that.
+
+
+
 ## `persist`
 **Usage:** `persist [method] [[params]]`
 
@@ -117,7 +137,10 @@ The payload can then be hosted anywhere you like, including on a Notion page!
 
 **Options:**
 
-Examples:
+**Examples:**
+
+
+
 
 ## `portscan`
 **Usage:** `portscan [IP/CIDR] [allport (true/false)] [concurrency] [timeout]`
