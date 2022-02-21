@@ -2,7 +2,9 @@ Once an agent has checked in to your listener page and you have a session on the
 
 ## Basic Command Usage
 All agent commands are interpreted and executed by using this syntax on the agent session page:
+
 ![image](https://user-images.githubusercontent.com/6811816/155021780-9eaf7454-89ee-479f-9860-98fccc058911.png)
+
 _The `todo` item has no 🎯 icon, so will not yet be executed by the agent._
 
 That means that from the agent's page, make a To-Do block (use the keyboard shortcut `/todo` and select from the list), then enter your command, then add the 🎯 emoji at the end. The agent identifies a to-do block with a target emoji in it as a command to execute on the host.
@@ -20,9 +22,11 @@ If you want to rerun the same command, uncheck the box and it will run at the ne
 **Note:** the agent only interprets a to-do block as a command if it is in the outer-most section of the page. So if your command is not running, try hitting escape until the to-do block is sitting furthest to the left on the page. If you put a to-do block as a child of another block on the page, the agent will not interpret it:
 
 ![image](https://user-images.githubusercontent.com/6811816/155022072-098f032a-6ab5-4950-9df5-76a330eeb10a.png)
+
 _The indendation denotes the second command is actually a child of the first, and won't be executed._
 
 ![image](https://user-images.githubusercontent.com/6811816/155022138-6916c725-86e5-451b-8004-fadae5867cc8.png)
+
 _There we go._
 
 # Commands
