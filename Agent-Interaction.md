@@ -23,45 +23,45 @@ If you want to rerun the same command, uncheck the box and it will run at the ne
 These are all of the available commands for the agent, what they do, their usage, and some examples.
 
 ## `cd`
-Usage: `cd [dir]`
+**Usage:** `cd [dir]`
 
-Description: Changes directory without invoking the shell.
+**Description:** Changes directory without invoking the shell. Relative paths are accepted.
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `download`
-Usage: `download [url] [[path]]` 
+**Usage:** `download [url] [[path]]` 
 
-Description: Downloads file from a url. If `[path]` is provided, that is where the file will be written, if it can be. If `[path]` is not provided, the final component of the URI will be used as the filename.
+**Description:** Downloads file from a url. If `[path]` is provided, that is where the file will be written, if it can be. If `[path]` is not provided, the final component of the URI will be used as the filename.
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `elevate`
-Usage: `elevate [method] [[params]]`
+**Usage:** `elevate [method] [[params]]`
 
-Description: Attempt to elevate permissions using the designated `method`. Available methods depend on platform.
+**Description:** Attempt to elevate permissions using the designated `method`. Available methods depend on platform.
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `getprivs`
-Usage:
+**Usage:**
 
-Description:
+**Description:**
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `inject` (Windows Only)
-Usage: `inject [url] [pid] [b64_iterations]`
+**Usage:** `inject [url] [pid] [b64_iterations]`
 
-Description: Injects shellcode into the given PID using process injection (`CreateRemoteThread`). The shellcode is downloaded from `[url]` and injected into the given `[pid]`. The command expects a file of comma-separated hex values, encoded in base64 `[b64_iterations]` number of times. This technique allows the shellcode to bypass Defender detections quite effectively.
+**Description:** Injects shellcode into the given PID using process injection (`CreateRemoteThread`). The shellcode is downloaded from `[url]` and injected into the given `[pid]`. The command expects a file of comma-separated hex values, encoded in base64 `[b64_iterations]` number of times. This technique allows the shellcode to bypass Defender detections quite effectively.
 
 An example process for creating the file might be:
 
@@ -83,87 +83,87 @@ base64 -w 0 note.txt | base64 -w 0 | base64 -w 0 > note_encoded.txt
 ```
 The payload can then be hosted anywhere you like, including on a Notion page!
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `persist`
-Usage:
+**Usage:** `persist [method] [[params]]`
 
-Description:
+**Description:** Gain persistence via a number of different `method`s. Available techniques vary depending on platform.
 
-Options:
+**Options:**
 
 Examples:
 
 ## `portscan`
-Usage:
+**Usage:** 
 
-Description:
+**Description:**
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `ps`
-Usage: `ps`
+**Usage:** `ps`
 
-Description: Lists processes. Returns the PID and process name of each discovered process. This command does not use the shell.
+**Description:** Lists processes. Returns the PID and process name of each discovered process. This command does not use the shell.
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `pwd`
-Usage:
+**Usage:**
 
-Description:
+**Description:**
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `runas`
-Usage:
+**Usage:**
 
-Description:
+**Description:**
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `save`
-Usage:
+**Usage:**
 
-Description:
+**Description:**
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `shell`
-Usage: `shell [command] `
+**Usage:** `shell [command] `
 
-Description: Executes the given shell command. Output or error will be returned. On Linux, executes the command by calling `/bin/bash`. On Windows, executes the command by calling `cmd.exe`
+**Description:** Executes the given shell command. Output or error will be returned. On Linux, executes the command by calling `/bin/bash`. On Windows, executes the command by calling `cmd.exe`
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `shutdown`
-Usage: `shutdown`
+**Usage:** `shutdown`
 
-Description: Shuts down the agent. Stops the agent process on the host. No further commands can be issued to the agent.
+**Description:** Shuts down the agent. Stops the agent process on the host. No further commands can be issued to the agent.
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
 
 ## `sleep`
-Usage:
+**Usage:**
 
-Description:
+**Description:**
 
-Options:
+**Options:**
 
-Examples:
+**Examples:**
