@@ -5,7 +5,7 @@ All agent commands are interpreted and executed by using this syntax on the agen
 
 ![image](https://user-images.githubusercontent.com/6811816/155021780-9eaf7454-89ee-479f-9860-98fccc058911.png)
 
-_The `todo` item has no 🎯 icon, so will not yet be executed by the agent._
+The `todo` item has no 🎯 icon, so will not yet be executed by the agent.
 
 That means that from the agent's page, make a To-Do block (use the keyboard shortcut `/todo` and select from the list), then enter your command, then add the 🎯 emoji at the end. The agent identifies a to-do block with a target emoji in it as a command to execute on the host.
 
@@ -23,11 +23,11 @@ If you want to rerun the same command, uncheck the box and it will run at the ne
 
 ![image](https://user-images.githubusercontent.com/6811816/155022072-098f032a-6ab5-4950-9df5-76a330eeb10a.png)
 
-_The indendation denotes the second command is actually a child of the first, and won't be executed._
+The indendation denotes the second command is actually a child of the first, and won't be executed.
 
 ![image](https://user-images.githubusercontent.com/6811816/155022138-6916c725-86e5-451b-8004-fadae5867cc8.png)
 
-_There we go._
+There we go.
 
 # Commands
 These are all of the available commands for the agent, what they do, their usage, and some examples.
@@ -41,6 +41,9 @@ These are all of the available commands for the agent, what they do, their usage
 
 **Examples:**
 
+![image](https://user-images.githubusercontent.com/6811816/155022432-6c539989-1f1b-432c-a4bf-9c7e93315a9f.png)
+
+
 ## `download`
 **Usage:** `download [url] [[path]]` 
 
@@ -49,6 +52,16 @@ These are all of the available commands for the agent, what they do, their usage
 **Options:**
 
 **Examples:**
+
+![image](https://user-images.githubusercontent.com/6811816/155026225-eb0eb0af-1647-430b-b041-68a935a74ce6.png)
+
+Don't forget to remove the auto-generated link from the URL, or OffensiveNotion won't be able to parse it.
+
+![image](https://user-images.githubusercontent.com/6811816/155026344-9d3376e1-cfea-408f-bec6-cf59f373ade3.png)
+
+![image](https://user-images.githubusercontent.com/6811816/155026371-fb037c24-2b4c-4d2b-b023-390866a43cc5.png)
+
+Hey look! There it is.
 
 ## `elevate`
 **Usage:** `elevate [method] [[params]]`
