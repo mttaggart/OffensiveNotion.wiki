@@ -32,18 +32,18 @@ Options:
 Examples:
 
 ## `download`
-Usage: `download [url] [path]` 
+Usage: `download [url] [[path]]` 
 
-Description: Downloads file from a url. If `[path]` is provided, that is where the file will be written, if it can be.
+Description: Downloads file from a url. If `[path]` is provided, that is where the file will be written, if it can be. If `[path]` is not provided, the final component of the URI will be used as the filename.
 
 Options:
 
 Examples:
 
 ## `elevate`
-Usage:
+Usage: `elevate [method] [[params]]`
 
-Description:
+Description: Attempt to elevate permissions using the designated `method`. Available methods depend on platform.
 
 Options:
 
