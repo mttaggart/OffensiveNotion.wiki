@@ -1,4 +1,3 @@
-# Misc
 Other information about OffensiveNotion that you may find useful.
 
 ## Web Delivery
