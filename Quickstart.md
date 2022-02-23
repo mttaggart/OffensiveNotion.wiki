@@ -39,5 +39,4 @@ $ sudo python3 main.py [-h] [-o {linux,windows}] [-b {debug,release}] [-c] [-w] 
 ```
 The only two arguments that are required are `-o`, for the OS, and `-b`, for the build (debug or release). The additional arguments are covered in the [Misc](https://github.com/HuskyHacks/OffensiveNotion/wiki/Misc) section.
 
-
-...and follow the prompts to perform the installation. It creates a Docker container and creates the agent inside, then copies it to your physical host and deletes the container.
+Once the script is running, follow the prompts to perform the installation. It creates a Docker container and creates the agent inside, then copies it to your physical host and deletes the container.
