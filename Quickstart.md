@@ -36,6 +36,8 @@ $ poetry install
 Then run the main script:
 ```
 $ sudo python3 main.py [-h] [-o {linux,windows}] [-b {debug,release}] [-c] [-w] [-m {powershell,wget-linux,wget-psh,python-linux,python-windows}] [-ip HOSTIP] [-p PORT]
-
 ```
+The only two arguments that are required are `-o`, for the OS, and `-b`, for the build (debug or release). The additional arguments are covered in the Misc section.
+
+
 ...and follow the prompts to perform the installation. It creates a Docker container and creates the agent inside, then copies it to your physical host and deletes the container.
