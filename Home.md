@@ -108,13 +108,5 @@ $ sudo python3 main.py [-h] [-o {linux,windows}] [-b {debug,release}] [-c]
 ```
 ...and follow the prompts to perform the installation. It creates a Docker container and creates the agent inside, then copies it to your physical host and deletes the container.
 
-## Agent Control
-When your agent is built and dispatched to the target environment, it uses your secret key and the parent page ID to check in. Once this happens, a new page with the hostname of where the agent landed will appear as a child page of your listener:
-
-When you click on this page, you are now in the agent's "session". Which is really just a notebook page for the most part, but has some special functions.
-
-### Running commands
-
-
 
 
