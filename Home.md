@@ -1,7 +1,7 @@
 
-> _"Hey, you got your note app in my C2!"_
+> _"Hey, you got your notetaking app in my C2!"_
 
-> _"Hey, you got your C2 in my note app!"_
+> _"Hey, you got your C2 in my notetaking app!"_
 
 # OffensiveNotion
 Want to document your red team operation, but think it's lame your notetaking application can't aid in your post-exploitation efforts? Now your notetaking app _is_ your C2, with OffensiveNotion!
