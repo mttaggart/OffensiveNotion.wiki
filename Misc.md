@@ -66,4 +66,30 @@ husky@ubuntu:~/Desktop/OffensiveNotion$ sudo python3 main.py -b release -o linux
 ```
 
 ## C2 Linter
-Runs a check on the C2
+Runs a check to ensure the API key and Parent Page ID can check in successfully.
+
+### Usage
+This is invoked from `main.py` with the following flag:
+```
+  -c, --c2lint          C2 linter. Checks your C2 config by creating a test page on your Listener.
+```
+### Example
+```
+husky@ubuntu:~/Desktop/OffensiveNotion$ sudo python3 main.py -b release -o windows --c2lint -w -m powershell -ip 10.10.1.130 -p 8080
+[*] Checking Docker...
+[+] Docker is installed!
+[*] Checking config file...
+[+] Config file located!
+[*] Your configs are: 
+    [*] SLEEP: 5
+    [*] JITTER: 0
+    [*] API_KEY: [REDACTED]
+    [*] PARENT_PAGE_ID: [...]
+    [*] LOG_LEVEL: 0
+[*] Checking your C2 configs...
+[*] POSTing to the Notion API...
+[*] Status code: 200
+[+] C2 check passed! Check your Notion notebook for a C2_LINT_TEST page.
+```
+![image](https://user-images.githubusercontent.com/57866415/155321991-3e504358-eb2a-41db-a92b-e086c37cba07.png)
+
