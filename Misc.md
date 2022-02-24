@@ -67,6 +67,8 @@ husky@ubuntu:~/Desktop/OffensiveNotion$ sudo python3 main.py -b release -o linux
 ```
 
 ## C2 Linter
+Ok, it's not _really_ a linter like the one in Cobalt Strike, but it will help you troubleshoot if your agent isn't working.
+
 Runs a check to ensure the API key and Parent Page ID can check in successfully.
 
 ### Usage
