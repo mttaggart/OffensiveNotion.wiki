@@ -8,4 +8,4 @@ A: Generally speaking, this means that they are either set in a child block of a
 
 **Q: How OPSEC safe is this C2?**
 
-A: We made a whole page on that subject, check it out [here](https://github.com/HuskyHacks/OffensiveNotion/wiki/7.-OPSEC-Considerations)
+A: We made a whole page on that subject, check it out [here](https://github.com/HuskyHacks/OffensiveNotion/wiki/7.-OPSEC-Considerations).
