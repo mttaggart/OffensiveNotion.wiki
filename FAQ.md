@@ -20,4 +20,4 @@ A: In mind January 2022, I (HuskyHacks) discovered [this](https://twitter.com/Hu
 
 Then, Taggart formed a prototype POC for using the Notion API from a Python script. He did this on stream. It's a really good stream so check out parts I and II [here](https://www.youtube.com/watch?v=wOecS9zF7t4&ab_channel=TaggartTech) and [here](https://www.youtube.com/watch?v=BbA9rs_rs1M&t=7392s&ab_channel=TaggartTech). Many laughs were had by all.
 
-But after the memes subsided, we realized that the general concept here was a LOTS (living off trusted sites) goldmine. So we rolled out on making the real deal. THe first agent was going to be written in Nim but we hit some major road blocks. Then we wrote the agent in Rust and it worked like a charm.
+But after the memes subsided, we realized that the general concept here was a LOTS (living off trusted sites) goldmine. So we rolled out on making the real deal. The first agent was going to be written in Nim but we hit some major roadblocks. Then we wrote the agent in Rust and it worked like a charm.
