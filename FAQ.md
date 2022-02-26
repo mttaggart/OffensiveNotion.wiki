@@ -13,3 +13,11 @@ A: We made a whole page on that subject, check it out [here](https://github.com/
 #### **Q: Why doesn't this C2 have [insert sophisticated red teaming shenanigan/TTP]?**
 
 A: Two answers here. One is that we may be in the process of adding it over time. But two is that we may have no plans to add it at all. We've already worked very hard to include core C2 features in this platform, with plans to add more. But we can't work on this full time and some features are simply too much of a time commitment to implement.
+
+#### **Q: What was the inspiration for this C2**
+
+A: In mind January 2022, I (HuskyHacks) discovered [this](https://twitter.com/HuskyHacksMK/status/1483239358329151491) about the Notion app. TL;DR: files added to a private Notion page are held in an S3 bucket and if you can get the link for that resource, you can send it to anyone and they can see it even if they don't have access to your notebook. This is basically an unlimited engine for high-trust phishing via S3 links! So that got the ball rolling on looking at the security aspects of Notion in the first place.
+
+Then, Taggart formed a prototype POC for using the Notion API from a Python script. He did this on stream. It's a really good stream so check out parts I and II [here](https://www.youtube.com/watch?v=wOecS9zF7t4&ab_channel=TaggartTech) and [here](https://www.youtube.com/watch?v=BbA9rs_rs1M&t=7392s&ab_channel=TaggartTech). Many laughs were had by all.
+
+But after the memes subsided, we realized that the general concept here was a LOTS (living off trusted sites) goldmine. So we rolled out on making the real deal. THe first agent was going to be written in Nim but we hit some major road blocks. Then we wrote the agent in Rust and it worked like a charm.
