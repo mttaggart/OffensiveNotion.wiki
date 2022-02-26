@@ -9,3 +9,7 @@ A: Generally speaking, this means that they are either set in a child block of a
 #### **Q: How OPSEC safe is this C2?**
 
 A: We made a whole page on that subject, check it out [here](https://github.com/HuskyHacks/OffensiveNotion/wiki/7.-OPSEC-Considerations).
+
+#### **Q: Why doesn't this C2 have [insert sophisticated red teaming shenanigan/TTP]?**
+
+A: Two answers here. One is that we may be in the process of adding it over time. But two is that we may have no plans to add it at all. We've already worked very hard to include core C2 features in this platform, with plans to add more. But we can't work on this full time and some features are simply too much of a time commitment to implement.
