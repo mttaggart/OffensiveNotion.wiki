@@ -63,9 +63,7 @@ With a little setup, you can...
 ![image](https://user-images.githubusercontent.com/57866415/155604758-f362af96-5fe0-4425-88e3-b0170ce1e8c6.png)
 
 
-* And, perform remote shellcode injection:
-
-[pic]
+* And [much more!](https://github.com/HuskyHacks/OffensiveNotion/wiki/6.-Agent-Interaction)
 
 ---
 
