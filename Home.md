@@ -49,6 +49,8 @@ With a little setup, you can...
 
 ![image](https://user-images.githubusercontent.com/57866415/155856542-766917f5-6842-4810-a3eb-fa96364f80cd.png)
 
+![image](https://user-images.githubusercontent.com/57866415/155859976-abd7d912-019e-4555-98f7-d02c854e6697.png)
+
 * Elevate to the administrator context:
 
 ![image](https://user-images.githubusercontent.com/57866415/155604454-97bcec84-29e9-43a7-960d-5fb7eb66e615.png)
