@@ -65,9 +65,9 @@ With a little setup, you can...
 ![image](https://user-images.githubusercontent.com/57866415/155604758-f362af96-5fe0-4425-88e3-b0170ce1e8c6.png)
 
 
-* And [much more!](https://github.com/HuskyHacks/OffensiveNotion/wiki/6.-Agent-Interaction)
+* And [much more!](https://github.com/mttaggart/OffensiveNotion/wiki/6.-Agent-Interaction)
 
 ---
 
 ## Getting Started
-Please see the [Quickstart guide](https://github.com/HuskyHacks/OffensiveNotion/wiki/2.-Quickstart) for info on how to get going!
+Please see the [Quickstart guide](https://github.com/mttaggart/OffensiveNotion/wiki/2.-Quickstart) for info on how to get going!
