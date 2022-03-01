@@ -1,6 +1,21 @@
 Some frequently asked questions!
 
 ---
+#### **Q: So does this mean you hacked the Notion application?**
+
+A: Nope! We don't have access to the code of the Notion application, nor do we need it. The use of the Notion app in this project is completely legitimate in terms of the app's functionality. In terms of this project, all you do in the Notion app is type things into it. Like you would if you were, ya know, taking notes. 
+
+The agent is a custom piece of software built from the ground up to interact with the Notion API. Again, this interaction is executed via completely legitimate developer API functionality. Weather you make API calls from the agent or a Python script or some weird Rube Goldberg in-house CI/CD mechanism, the API does not care where it comes from as long as the calls are constructed correctly.
+
+So from both sides of the equation, you end up using the Notion app in accordance with its intended purpose (you type things into it) and you use a custom application to make API calls to the developer API. The fact that this thing can execute commands is incidental.
+
+😈
+
+**Q: Ok smart guy, what about the Notion app launching when you click on the agent?**
+
+A: Astute observation, straw-man questioner! When it's configured to do so, the agent calls the shell to open the host's web browser in app mode. In the Windows example, this makes Edge launch with a limited interface that hides its URL bar and other web browser features. This is a fascinating feature and we're surprised more malware doesn't make use of it.
+
+So no, the actual Notion app isn't even launched when the agent kicks off. It's just Edge in app mode visiting the Notion homepage.
 
 #### **Q: Why aren't my commands running?**
 
