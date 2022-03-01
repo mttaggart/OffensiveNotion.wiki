@@ -17,6 +17,8 @@ A: Astute observation, straw-man questioner! When it's configured to do so, the 
 
 So no, the actual Notion app isn't even launched when the agent kicks off. It's just Edge in app mode visiting the Notion homepage.
 
+(One could go so far as to say that Notion _doesn't even need to be installed on the host at all_ to use this project, which would really be something.)
+
 #### **Q: Why aren't my commands running?**
 
 A: Generally speaking, this means that they are either set in a child block of another block or are evaluated as already having been run. To fix this, always make sure your command To-Do blocks are always set to the furthest left on the page that they can go (i.e., hit backspace a few times until it is at the very beginning of the left side margin). If that still doesn't work, simply delete and retype the commands. Copy/paste sometimes does not work for this purpose so if that's the case, type them all out by hand.
