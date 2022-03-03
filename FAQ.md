@@ -3,9 +3,9 @@ Some frequently asked questions!
 ---
 #### **Q: So does this mean you hacked the Notion application?**
 
-A: Nope! We don't have access to the code of the Notion application, nor do we need it. The use of the Notion app in this project is completely legitimate in terms of the app's functionality. In terms of this project, all you do in the Notion app is type things into it. Like you would if you were, ya know, taking notes. 
+A: Nope! We don't have access to the code of the Notion application, nor do we need it. The use of the Notion app in this project is completely legitimate in terms of the app's functionality. The "server" of this C2 is the unaltered, regular old Notion app itself. **We have not altered the original Notion application in any way for this project.** You issue commands through the server by typing notes into the notebook. Like you would if you were, ya know, taking regular notes. 
 
-The agent is a custom piece of software built from the ground up to interact with the Notion API. Again, this interaction is executed via completely legitimate developer API functionality. Weather you make API calls from the agent or a Python script or some weird Rube Goldberg in-house CI/CD mechanism, the API does not care where it comes from as long as the calls are constructed correctly.
+The agent is a custom piece of software built from the ground up to interact with the Notion API. Again, this interaction is executed via completely legitimate developer API functionality. Whether you make API calls from the agent or a Python script or some weird Rube Goldberg in-house CI/CD mechanism, the API does not care where it comes from as long as the calls are constructed correctly.
 
 So from both sides of the equation, you end up using the Notion app in accordance with its intended purpose (you type things into it) and you use a custom application to make API calls to the developer API. The fact that this thing can execute commands is incidental.
 
