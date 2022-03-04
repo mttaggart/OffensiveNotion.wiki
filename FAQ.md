@@ -1,7 +1,7 @@
 Some frequently asked questions!
 
 ---
-#### **Q: So does this mean you hacked the Notion application?**
+### **Q: So does this mean you hacked the Notion application?**
 
 A: Nope! We don't have access to the code of the Notion application, nor do we need it. The use of the Notion app in this project is completely legitimate in terms of the app's functionality. The "server" of this C2 is the unaltered, regular old Notion app itself. **We have not altered the original Notion application in any way for this project.** You issue commands through the server by typing notes into the notebook. Like you would if you were, ya know, taking regular notes. 
 
@@ -11,7 +11,7 @@ So from both sides of the equation, you end up using the Notion app in accordanc
 
 😈
 
-**Q: Ok smart guy, what about the Notion app launching when you click on the agent?**
+### **Q: Ok smart guy, what about the Notion app launching when you click on the agent?**
 
 A: Astute observation, straw-man questioner! When it's configured to do so, the agent calls the shell to open the host's web browser in app mode. In the Windows example, this makes Edge launch with a limited interface that hides its URL bar and other web browser features. This is a fascinating feature and we're surprised more malware doesn't make use of it.
 
@@ -19,19 +19,19 @@ So no, the actual Notion app isn't even launched when the agent kicks off. It's 
 
 (One could go so far as to say that Notion _doesn't even need to be installed on the host at all_ to use this project, which would really be something.)
 
-#### **Q: Why aren't my commands running?**
+### **Q: Why aren't my commands running?**
 
 A: Generally speaking, this means that they are either set in a child block of another block or are evaluated as already having been run. To fix this, always make sure your command To-Do blocks are always set to the furthest left on the page that they can go (i.e., hit backspace a few times until it is at the very beginning of the left side margin). If that still doesn't work, simply delete and retype the commands. Copy/paste sometimes does not work for this purpose so if that's the case, type them all out by hand.
 
-#### **Q: How OPSEC safe is this C2?**
+### **Q: How OPSEC safe is this C2?**
 
 A: We made a whole page on that subject, check it out [here](https://github.com/mttaggart/OffensiveNotion/wiki/7.-OPSEC-Considerations).
 
-#### **Q: Why doesn't this C2 have [insert sophisticated red teaming shenanigan/TTP]?**
+### **Q: Why doesn't this C2 have [insert sophisticated red teaming shenanigan/TTP]?**
 
 A: Two answers here. One is that we may be in the process of adding it over time. But two is that we may have no plans to add it at all. We've already worked very hard to include core C2 features in this platform, with plans to add more. But we can't work on this full time and some features are simply too much of a time commitment to implement.
 
-#### **Q: What was the inspiration for this C2**
+### **Q: What was the inspiration for this C2**
 
 Full A: Read the [blog post](https://medium.com/@huskyhacks.mk/we-put-a-c2-in-your-notetaking-app-offensivenotion-3e933bace332)!
 
