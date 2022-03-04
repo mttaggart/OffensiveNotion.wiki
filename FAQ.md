@@ -33,6 +33,8 @@ A: We made a whole page on that subject, check it out [here](https://github.com/
 
 A: Two answers here. One is that we may be in the process of adding it over time. But two is that we may have no plans to add it at all. We've already worked very hard to include core C2 features in this platform, with plans to add more. But we can't work on this full time and some features are simply too much of a time commitment to implement.
 
+So if you have any recommendations, please consider [submitting an issue!](https://github.com/mttaggart/OffensiveNotion/issues). Treat it like Far Cry 3: look for jobs on the bulletin board. If you find a good issue that you think you can complete, code it up and [submit a PR](https://github.com/mttaggart/OffensiveNotion/pulls).
+
 ### **Q: What was the inspiration for this C2**
 
 Full A: Read the [blog post](https://medium.com/@huskyhacks.mk/we-put-a-c2-in-your-notetaking-app-offensivenotion-3e933bace332)!
