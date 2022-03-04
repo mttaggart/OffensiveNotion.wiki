@@ -17,6 +17,8 @@ A: Astute observation, straw-man questioner! When it's configured to do so, the 
 
 So no, the actual Notion app isn't even launched when the agent kicks off. It's just Edge in app mode visiting the Notion homepage.
 
+See the [Host-based signature](https://github.com/mttaggart/OffensiveNotion/wiki/7.-OPSEC-Considerations#host-based-signatures) section of the OPSEC guide for more info on this nifty little trick.
+
 (One could go so far as to say that Notion _doesn't even need to be installed on the host at all_ to use this project, which would really be something.)
 
 ### **Q: Why aren't my commands running?**
