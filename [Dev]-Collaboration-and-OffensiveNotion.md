@@ -24,4 +24,11 @@ Congratulations, you now have a teamserver!
 
 5. Once their name shows up in the search list, click on it and then click "Invite"
 6. Once they accept, they can access that page and all subpages! This means they can access the Listener page and all of the agents that check in. Get to collaboratin'!
- 
+
+Tag your other operators during the engagement and tell them about interesting information...
+
+![image](https://user-images.githubusercontent.com/57866415/158025272-9657fb9e-95c5-4d6b-b920-0ed90c4d41d3.png)
+
+Comment, caption, highlight, and summarize findings! 
+
+![image](https://user-images.githubusercontent.com/57866415/158025310-13991244-82e5-48db-b39d-dc620c2b84a3.png)
