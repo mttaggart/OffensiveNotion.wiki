@@ -32,3 +32,7 @@ Tag your other operators during the engagement and tell them about interesting i
 Comment, caption, highlight, and summarize findings! 
 
 ![image](https://user-images.githubusercontent.com/57866415/158025310-13991244-82e5-48db-b39d-dc620c2b84a3.png)
+
+The app will also alert you when there are changes to the page. So it will let you know when agents check in or your co-operator performs an action.
+
+![image](https://user-images.githubusercontent.com/57866415/158025372-fcbc7c6c-ceb2-4522-8ba8-2e1803f01d91.png)
