@@ -36,3 +36,12 @@ Comment, caption, highlight, and summarize findings!
 The app will also alert you when there are changes to the page. So it will let you know when agents check in or your co-operator performs an action.
 
 ![image](https://user-images.githubusercontent.com/57866415/158025372-fcbc7c6c-ceb2-4522-8ba8-2e1803f01d91.png)
+
+## Accessing via Mobile Device
+It's about as straightforward as it sounds!
+
+Notion is available on most mobile platforms. One you get the app and sign in, you have access to all of your notebooks. This includes your LISTENER page.
+
+![image](https://user-images.githubusercontent.com/57866415/158025520-490aff21-2bc0-44bc-a8f6-25f9fe2abe72.png)
+
+Pwn on the run, with OffensiveNotion!
