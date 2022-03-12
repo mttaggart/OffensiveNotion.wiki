@@ -1,0 +1,27 @@
+This page covers the collaborative features of OffensiveNotion. Topics include using Notion for distributed, collaborative red team operations and using the mobile Notion application to issue commands to your agent.
+
+## The "Teamserver"
+OffensiveNotion has a teamserver!
+
+No, really! And the best part is the OffensiveNotion devs didn't need to lift a finger to implement it.
+
+The Notion application is a collaborative notetaking platform by design. The free tier of Notion allows you to invite a handful of friends to view and edit your Notion pages.
+
+Because all agent commands are issued through your specified Notion listener page, this means that you can invite your friends and red team colleagues and give them access to your Notion page! A single Listener page can handle multiple agents and multiple red teamers can be invited to view and edit your Listener.
+
+Congratulations, you now have a teamserver!
+
+### How Do I Invite People To Collaborate On My Listener Page?
+1. Choose the page that you want to invite your red team compatriots to. This can be your Listener page itself, or perhaps one level up from that where you may be keeping other notes for the op. In this example, the main page for OPERATION: SNEAKYSLOTH has the LISTENER page as a child.
+
+![image](https://user-images.githubusercontent.com/57866415/158024225-67520943-0e33-43cb-a271-b335ae757a14.png)
+
+2. In the upper-right corner, click "Share."
+3. Click "Invite"
+4. Add the email or username of your collaborator. You can also modify the access rights when you grant them access
+
+![image](https://user-images.githubusercontent.com/57866415/158024287-b4c03c88-b713-490a-9115-d90fd72e2dd0.png)
+
+5. Once their name shows up in the search list, click on it and then click "Invite"
+6. Once they accept, they can access that page and all subpages! This means they can access the Listener page and all of the agents that check in. Get to collaboratin'!
+ 
