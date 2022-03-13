@@ -66,6 +66,14 @@ With a little setup, you can...
 
 ![image](https://user-images.githubusercontent.com/57866415/155604758-f362af96-5fe0-4425-88e3-b0170ce1e8c6.png)
 
+Collaborate with your friends and red team colleagues:
+
+![image](https://user-images.githubusercontent.com/57866415/158070014-41057f9f-33ec-4577-ae01-21b8bc889748.png)
+
+
+Even interact with your agents on your mobile device!
+
+![image](https://user-images.githubusercontent.com/57866415/158070028-4251f23f-9ea8-4d2b-bb1e-7a1daff69b68.png)
 
 * And [much more!](https://github.com/mttaggart/OffensiveNotion/wiki/6.-Agent-Interaction)
 
