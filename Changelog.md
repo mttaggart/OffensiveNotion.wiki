@@ -7,7 +7,8 @@ Changelog for OffensiveNotion
 - Refactored `main.py` where it is now executed by Docker from the physical host. 
 - Numerous changes to `main.py`'s logic.
 - Refactored container build to be much faster.
-- Added `requirements.txt` to repo
+- Added `requirements.txt` to repo.
+- README and Wiki changes to reflect changed/new capabilities.
 
 ## v1.0.0  - "Iron Age"
 ### MUST
