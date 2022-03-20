@@ -1,5 +1,14 @@
 Changelog for OffensiveNotion
 
+## v1.1.0 - "Steel"
+- Added macOS agent.
+- Added `selfdestruct` command.
+- Added `inject self` for shellcode injection. Uses a CreateThread pattern to inject shellcode into the running agent process and execute it as a thread.
+- Refactored `main.py` where it is now executed by Docker from the physical host. 
+- Numerous changes to `main.py`'s logic.
+- Refactored container build to be much faster.
+- Added `requirements.txt` to repo
+
 ## v1.0.0  - "Iron Age"
 ### MUST
 
