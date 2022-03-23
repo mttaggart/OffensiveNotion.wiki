@@ -27,7 +27,9 @@ To make this happen, you will need a Mac. Or you'll need to virtualize one, whic
 1. Download Platypus.
 2. Open it up. Platypus will also be blocked by default. Right-click->Open to actually open it.
 3. Platypus has several config options. Let's start with the icon. Grab the `notion.ico` from this repository and use it for the icon field.
+
 ![Screenshot_20220322_234216](https://user-images.githubusercontent.com/6811816/159638929-cfb1c437-05d2-408f-b138-26b72fcbb028.png)
+
 4. Platypus is designed to run shell scripts, but of course OffensiveNotion isn't one. So instead, you'll need to write a tiny script to work with ON itself. Something like:
 
 ```bash
