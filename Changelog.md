@@ -1,5 +1,9 @@
 Changelog for OffensiveNotion
 
+## Working
+- Build artifacts now contain debug versions for all OS.
+
+
 ## v1.1.0 - "Steel"
 - Added macOS agent.
 - Added `selfdestruct` command.
