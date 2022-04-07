@@ -1,7 +1,10 @@
 Changelog for OffensiveNotion
 
-## Working
+## Working (dev v1.2.0)
 - Build artifacts now contain debug versions for all OS.
+- `sysinfo` module acts as a one-stop shop for enumerating the host (early working prototype)
+- Execution guardrail checks for hostname, username, and (on Windows only) domain name.
+- `config` command can change agent configs on the fly.
 
 
 ## v1.1.0 - "Steel"
