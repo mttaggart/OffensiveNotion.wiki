@@ -5,6 +5,7 @@ Changelog for OffensiveNotion
 - `sysinfo` module acts as a one-stop shop for enumerating the host (early working prototype)
 - Execution guardrail checks for hostname, username, and (on Windows only) domain name.
 - `config` command can change agent configs on the fly.
+- Agent check-ins now have an emoji icon on the page: 💲 for low priv, #️⃣ for high priv. 
 
 
 ## v1.1.0 - "Steel"
