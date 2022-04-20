@@ -1,6 +1,6 @@
 Changelog for OffensiveNotion
 
-## Working (dev v1.2.0)
+## v1.2.0 - "Damascus"
 - Build artifacts now contain debug versions for all OS.
 - `sysinfo` module acts as a one-stop shop for enumerating the host (early working prototype)
 - Execution guardrail checks for hostname, username, and (on Windows only) domain name.
