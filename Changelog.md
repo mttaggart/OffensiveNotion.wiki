@@ -8,6 +8,7 @@ Changelog for OffensiveNotion
 - Execution guardrail checks for hostname, username, and (on Windows only) domain name.
 - `config` command can change agent configs on the fly.
 - Agent check-ins now have an emoji icon on the page: 💲 for low priv, #️⃣ for high priv. 
+- Litcrypt string encryption.
 
 
 ## v1.1.0 - "Steel"
